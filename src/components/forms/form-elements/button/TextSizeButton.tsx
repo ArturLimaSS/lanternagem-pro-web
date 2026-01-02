@@ -1,0 +1,11 @@
+import { Button, Stack } from '@mui/material';
+
+const TextSizeButton = () => (
+  <Stack spacing={1} direction="row" alignItems="center" justifyContent="center">
+    <Button>Small</Button>
+    <Button size="medium">Medium</Button>
+    <Button size="large">Large</Button>
+  </Stack>
+);
+
+export default TextSizeButton;
